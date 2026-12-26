@@ -4,4 +4,8 @@ Debug/
 Release/
 *.user
 *.suo
+<<<<<<< HEAD
 
+=======
+*.vsidx
+>>>>>>> 3b86951 (Add Class_Complex and Class_String labs)
